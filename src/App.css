@@ -1,0 +1,39 @@
+html,body,#root{
+  height:100%;
+  width:100%;
+  margin:0;
+  padding:0;
+}
+
+.app{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  background: linear-gradient(#fe75d2,#d47efc);
+  padding:0.5rem 0;
+}
+
+.header{
+  margin: 0.3em 0;
+  padding:0.3rem 0;
+  background-color: aliceblue;
+  text-align: center;
+}
+
+nav{
+  text-align: center;
+}
+
+nav a{
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+}
+
+nav a:hover{
+  color: #d47efc;
+}
+
+
+
+
